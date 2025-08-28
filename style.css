@@ -1,0 +1,115 @@
+
+body {
+    /* Fondo animado con gradiente pastel más rápido */
+    background: linear-gradient(135deg, #fbc2eb 0%, #a6c1ee 25%, #f9f586 50%, #b9fbc0 75%, #fbc2eb 100%);
+    background-size: 400% 400%;
+    animation: moveBg 2.5s linear infinite;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+
+
+@keyframes moveBg {
+    0% { background-position: 0% 50%; }
+    25% { background-position: 50% 100%; }
+    50% { background-position: 100% 50%; }
+    75% { background-position: 50% 0%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Capibara animada */
+.capybara-container {
+    width: 120px;
+    height: 80px;
+    margin-bottom: 10px;
+    overflow: visible;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.capybara-run {
+    width: 100px;
+    height: 60px;
+    animation: capybaraRun 2s linear infinite;
+}
+
+@keyframes capybaraRun {
+    0% { transform: translateX(0) scaleX(1); }
+    45% { transform: translateX(60px) scaleX(1); }
+    50% { transform: translateX(60px) scaleX(-1); }
+    95% { transform: translateX(0) scaleX(-1); }
+    100% { transform: translateX(0) scaleX(1); }
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 24px;
+    text-shadow: 1px 1px 8px #fff8;
+}
+
+#app {
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.18);
+    padding: 32px 28px 24px 28px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 320px;
+    max-width: 90vw;
+}
+
+#app input[type="number"],
+#app select {
+    width: 120px;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #b0b0b0;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+    transition: border 0.2s;
+}
+
+#app input[type="number"]:focus,
+#app select:focus {
+    border: 1.5px solid #74ebd5;
+}
+
+#app button {
+    background: linear-gradient(90deg, #a7c6c0 0%, #ACB6E5 100%);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 32px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-top: 16px;
+    cursor: pointer;
+    box-shadow: 0 2px 8px #74ebd533;
+    transition: background 0.2s, transform 0.1s;
+}
+
+#app button:hover {
+    background: linear-gradient(90deg, #ACB6E5 0%, #c2d9d5 100%);
+    transform: translateY(-2px) scale(1.04);
+}
+
+#result {
+    margin-top: 20px;
+    font-size: 1.2rem;
+    color: #333;
+    min-height: 28px;
+    text-align: center;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
